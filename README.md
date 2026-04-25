@@ -18,8 +18,7 @@ Dibuat sebagai project UTS Mata Kuliah Mikrokontroler — disimulasikan mengguna
  
 ## 🔗 Link Simulasi Tinkercad
  
-> [Klik di sini untuk membuka project di Tinkercad](https://www.tinkercad.com/things/XXXXXXX)
-> *(ganti link ini dengan link project lo)*
+> [Klik di sini untuk membuka project di Tinkercad]( https://www.tinkercad.com/things/4BIXNlm9SGA-copy-of-utsmicrocontroller-tubagus-budi-s)
  
 ---
  
@@ -261,7 +260,7 @@ smart-sorting-conveyor/
 ## 👤 Author
  
 **Tubagus Budi S**
-Mata Kuliah Mikrokontroler — [Nama Universitas]
+Mata Kuliah Mikrokontroler — Tekik Informatika — Universitas Teknologi Bandung
  
 ---
  
