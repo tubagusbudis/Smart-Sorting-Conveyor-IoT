@@ -260,7 +260,7 @@ smart-sorting-conveyor/
 ## 👤 Author
  
 **Tubagus Budi S**
-Mata Kuliah Mikrokontroler — Tekik Informatika — Universitas Teknologi Bandung
+Mata Kuliah Mikrokontroler — Teknik Informatika — Universitas Teknologi Bandung
  
 ---
  
